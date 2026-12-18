@@ -188,7 +188,11 @@ if(facebookButton&&!document.querySelector('.hero-line')){
   facebookButton.after(lineButton);
 }
 
-const radarTargets=[...new Set(document.querySelectorAll('a,button,.card,.job,.skill-row,.stat-item,.education-item,.certificate-card,.contact-item'))];
+const workObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  entry.target.classList.toggle('in-view',entry.isIntersecting);
+}));
+document.querySelectorAll('.work-item').forEach(item=>workObserver.observe(item));
+const radarTargets=[...new Set(document.querySelectorAll('a,button,.card,.job,.skill-row,.stat-item,.education-item,.certificate-card,.contact-item,.work-item'))];
 radarTargets.forEach(target=>{
   if(target.querySelector(':scope > .global-radar'))return;
   target.classList.add('radar-target');
