@@ -25,21 +25,14 @@ motionTargets.forEach(target=>{
 });
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 const stage=document.querySelector('[data-tilt]');
-const character=document.querySelector('.character-reveal');
-const faceHotspot=document.querySelector('.face-hotspot');
-if(stage&&matchMedia('(pointer:fine)').matches){
+if(stage&&matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){
   window.addEventListener('pointermove',e=>{
     const x=(e.clientX/innerWidth-.5)*8;
     const y=(e.clientY/innerHeight-.5)*-7;
     stage.style.transform=`perspective(1000px) rotateY(${x}deg) rotateX(${y}deg)`;
   });
-  window.addEventListener('pointerleave',()=>{stage.style.transform='';character?.classList.remove('face-active')});
+  window.addEventListener('pointerleave',()=>{stage.style.transform=''});
 }
-faceHotspot?.addEventListener('pointerenter',()=>character?.classList.add('face-active'));
-faceHotspot?.addEventListener('pointerleave',()=>character?.classList.remove('face-active'));
-faceHotspot?.addEventListener('focus',()=>character?.classList.add('face-active'));
-faceHotspot?.addEventListener('blur',()=>character?.classList.remove('face-active'));
-faceHotspot?.addEventListener('click',()=>{if(matchMedia('(pointer:coarse)').matches)character?.classList.toggle('face-active')});
 const skillPanel=document.querySelector('.skill-panel');
 const skillRows=[...document.querySelectorAll('.skill-row')];
 document.querySelectorAll('.skill-tab').forEach(tab=>tab.addEventListener('click',()=>{
