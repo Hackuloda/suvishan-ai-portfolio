@@ -16,6 +16,12 @@
   padding:0; border:0; background:none; cursor:pointer;
   filter:drop-shadow(0 17px 14px #0005);
 }
+.hero-stage .papa-motion {
+  position:absolute;right:3%;bottom:9%;z-index:5;
+  width:42px;height:42px;border:1px solid #fff8;border-radius:50%;
+  font:700 15px/1 sans-serif;color:white;background:#1119;cursor:pointer;
+}
+.papa-motion:is(:hover,:focus-visible){color:black;background:white}
 .papa:disabled {cursor:default}
 .papa img,.papa canvas {position:absolute;inset:0;width:100%;height:100%;display:block}
 .papa canvas {opacity:0}
