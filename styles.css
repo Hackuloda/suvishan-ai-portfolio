@@ -262,7 +262,8 @@ footer{background:var(--paper)}
 .work-item:last-child {border-bottom:1px solid #aaa}
 .work-item svg {width:100%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s,color .35s}
 .work-item:hover svg {transform:translateY(-4px);color:#146493}
-.work-item h3 {font:700 clamp(24px,3vw,48px)/1.06 "Space Grotesk",sans-serif;letter-spacing:-.055em;margin:10px 0 0}
+.work-item h3 {font:700 clamp(24px,3vw,48px)/1.06 "Space Grotesk",sans-serif;letter-spacing:-.055em;margin:10px 0 0;text-wrap:balance}
+.section-head > .ai-copy {font-size:clamp(15px,1.15vw,18px);font-weight:500;letter-spacing:normal;color:#c2c2c2;line-height:1.65}
 .work-item div span {font:700 10px "Space Grotesk",sans-serif;letter-spacing:.16em;color:#616161}
 .work-item p {line-height:1.65;font-size:clamp(15px,1.2vw,18px);color:#424242;margin:0;max-width:56ch}
 @media(max-width:760px){
