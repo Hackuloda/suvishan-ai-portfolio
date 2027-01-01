@@ -22,9 +22,13 @@
 }
 .papa-motion:is(:hover,:focus-visible){color:black;background:white}
 .papa img,.papa video {position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;background:transparent}
-.papa video {visibility:hidden}
-.papa.is-video video {visibility:visible}
+.papa video {visibility:hidden;opacity:0}
+.papa.is-probing video {visibility:visible;opacity:.001}
+.papa.is-video video {visibility:visible;opacity:1}
 .papa.is-video img {visibility:hidden}
+.papa-motion-label{display:none}
+.hero-stage .papa-motion.is-play:not([hidden]){display:flex;align-items:center;justify-content:center;gap:6px;width:auto;min-width:100px;padding:0 10px;border-radius:30px;white-space:nowrap;font-size:11px}
+.papa-motion.is-play .papa-motion-label{display:inline}
 .hero-stage .hud-b {right:0;top:8%;max-width:32%;padding:12px;box-sizing:border-box}
 .hero-stage .hud-b strong {font-size:clamp(11px,1.21vw,19px)}
 @media(max-width:1180px){
