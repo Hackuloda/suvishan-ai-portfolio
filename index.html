@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="lab-dispatch.css?v=1" />
   <link rel="stylesheet" href="lab-signal.css?v=1" />
   <link rel="stylesheet" href="lab-relay.css?v=1" />
+  <link rel="stylesheet" href="portfolio-refinements.css?v=2" />
 </head>
 <body>
   <div class="noise"></div>
@@ -21,6 +22,24 @@
     <a class="brand" href="#top"><span>SP</span> SUVISHAN</a>
     <nav><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#ai">AI Skills</a><a href="#education">Education</a><a href="#references">Certificates</a><a href="#contact">Contact</a></nav>
     <a class="pill" href="#experience">LET'S CONNECT <span>↘</span></a>
+    <details class="mobile-nav" id="mobile-nav">
+      <summary><span class="menu-closed-text">Menu</span><span class="menu-open-text">Close</span><span class="menu-bars" aria-hidden="true"><i></i><i></i></span></summary>
+      <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+        <div class="menu-head"><span>01 / Sections</span><small>PORTFOLIO</small></div>
+        <div class="menu-sections">
+          <a href="#top">Home</a><a href="#expertise">Expertise</a>
+          <a href="#experience">Experience</a><a href="#projects">Projects</a>
+          <a href="#ai">AI Skills</a><a href="#education">Education</a>
+          <a href="#references">Certificates</a><a href="#contact">Contact</a>
+        </div>
+        <div class="menu-head"><span>02 / Try a demo</span><small>SAMPLE DATA</small></div>
+        <div class="menu-labs">
+          <a href="#case-dashboard"><i></i><span>Dispatch board<small>Dashboard MGMT</small></span><b aria-hidden="true">↗</b></a>
+          <a href="#case-aiops"><i></i><span>Service atlas<small>Enterprise AIOps</small></span><b aria-hidden="true">↗</b></a>
+          <a href="#case-agents"><i></i><span>Agent relay<small>AI orchestration</small></span><b aria-hidden="true">↗</b></a>
+        </div>
+      </nav>
+    </details>
   </header>
 
   <main id="top">
@@ -38,7 +57,7 @@
         </div>
       </div>
 
-      <div class="hero-stage" data-tilt>
+      <div class="hero-stage" id="portrait-motion" data-tilt>
         <div class="orb"><span class="firefly-ring" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
         <div class="display-word">AI ARCHITECT</div>
         <div class="papa" aria-label="Suvishan's animated portrait">
@@ -113,22 +132,22 @@
       </div>
       <div class="additional-work"><span>MORE PROJECTS</span><div></div></div>
       <div class="work-list">
-        <article class="work-item reveal">
+        <article class="work-item reveal" id="work-myfinance">
           <svg viewBox="0 0 100 80" aria-hidden="true"><path d="M14 28q0-6 6-8L70 9v15M81 36V25H18q-4 0-4-4v41q0 6 6 6h61V54M88 36H67a9 9 0 0 0 0 18h21Z"/><circle cx="69" cy="45" r="2"/><path class="bars" d="M28 55v-8m9 8V37m9 18V43"/></svg>
           <div><span>04 / ANDROID</span><h3>MyFinance</h3></div>
           <p>A personal finance app that brings wallet balances, a transaction calendar and spending reports together. Savings goals give each month’s numbers a longer-term purpose.</p>
         </article>
-        <article class="work-item reveal">
+        <article class="work-item reveal" id="work-myhealth">
           <svg viewBox="0 0 100 80" aria-hidden="true"><path d="M50 70 17 38C0 17 31-4 50 20c19-24 50-3 33 18Z"/><path class="trace" pathLength="1" d="M13 40h22l7-12 10 25 7-13h28"/></svg>
           <div><span>05 / MOBILE UX</span><h3>MyHealth</h3></div>
           <p>A mobile design study for personal health. The central question is what someone needs to see at a glance and which details can wait until they tap.</p>
         </article>
-        <article class="work-item reveal">
+        <article class="work-item reveal" id="work-campaign">
           <svg viewBox="0 0 100 80" aria-hidden="true"><rect x="10" y="10" width="80" height="58" rx="5"/><path d="M10 22h80M18 16h2m5 0h2m5 0h2M21 34h29m-29 8h18M21 51h21v8H21z"/><path class="float" d="M60 34l9 27 4-11 11-4Z"/></svg>
           <div><span>06 / WEB DESIGN</span><h3>Campaign pages</h3></div>
           <p>I design landing pages around the promise made in each ad. A matching headline, product visuals and one clear next step carry that message through to the mobile screen.</p>
         </article>
-        <article class="work-item reveal">
+        <article class="work-item reveal" id="work-local-ai">
           <svg viewBox="0 0 100 80" aria-hidden="true">
             <rect x="15" y="6" width="70" height="19" rx="4"/><rect x="15" y="30" width="70" height="19" rx="4"/>
             <path d="M24 16h19M24 40h19M50 49v9"/>
@@ -149,12 +168,12 @@
           <div><span>09 / PRINT ON DEMAND</span><h3>Etsy &amp; POD</h3></div>
           <p>From original artwork to a product listing, I explore how print placement, scale and color change the way a design looks on merchandise.</p>
         </article>
-        <article class="work-item reveal">
+        <article class="work-item reveal" id="work-noirform">
           <svg viewBox="0 0 100 80" aria-hidden="true"><path d="M22 26H78L84 69H16ZM37 32V21a13 13 0 0 1 26 0v11"/><g class="float"><path d="M36 45l14-8 14 8v14l-14 7-14-7zM36 45l14 7 14-7M50 52v14"/></g></svg>
           <div><span>10 / E-COMMERCE</span><h3>NOIR//FORM</h3></div>
           <p>A Thai and English fashion storefront with a 3D fitting room. Visitors can switch outfits, compare sizes and try the checkout flow without making a payment.</p>
         </article>
-        <article class="work-item reveal">
+        <article class="work-item reveal" id="work-papa">
           <svg viewBox="0 0 100 80" aria-hidden="true"><path d="M29 60Q10 39 27 20Q47 0 72 20Q90 37 71 60M37 59q13 12 26 0M22 34h22l3 4h6l3-4h22M23 34q-1 25 20 14l4-10M77 34q1 25-20 14l-4-10"/><path class="eyes" d="M34 40v4M66 40v4"/></svg>
           <div><span>11 / AI MOTION DESIGN</span><h3>Papa Studio</h3></div>
           <p>An AI-assisted animated portrait based on my own image. I integrated its transparent-background motion into a responsive web hero with a pause control and reduced-motion support.</p>
@@ -164,21 +183,24 @@
     <section id="ai" class="ai-section">
       <div class="shell ai-grid">
         <div class="section-head dark reveal"><p>04 / AI CAPABILITIES</p><h2>Human experience.<br><em>Amplified by AI.</em></h2><p class="ai-copy">I use AI-assisted development (vibe coding) to turn interface ideas into working screens. In MyFinance, I focus on how people browse transactions by date. For Dashboard MGMT, I adapt the same business data for a control panel and a TV display, and prototype how role-based AI agents can coordinate work and report task status.</p></div>
-        <div class="skill-panel reveal">
-          <div class="skill-tabs" role="tablist" aria-label="Skill categories">
-            <button class="skill-tab active" data-filter="all" role="tab">ALL</button>
-            <button class="skill-tab" data-filter="design" role="tab">UX/UI</button>
-            <button class="skill-tab" data-filter="build" role="tab">BUILD</button>
-            <button class="skill-tab" data-filter="ai" role="tab">AI</button>
+        <div class="proof-panel reveal" aria-labelledby="proof-title">
+          <div class="proof-heading"><div><span>CAPABILITIES / 07</span><h3 id="proof-title">Skills in practice.</h3></div><span class="proof-badge"><i></i> SEE THE WORK</span></div>
+          <p class="proof-intro">Explore each capability through a related interactive prototype, project note or source repository.</p>
+          <div class="proof-filters" role="group" aria-label="Filter capabilities">
+            <button type="button" data-proof-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-proof-filter="design" aria-pressed="false">UX/UI</button>
+            <button type="button" data-proof-filter="build" aria-pressed="false">Build</button>
+            <button type="button" data-proof-filter="ai" aria-pressed="false">AI</button>
           </div>
-          <div class="skill-rankings">
-            <article class="skill-row" data-category="design" style="--level:62%;--glow:#81ff60"><b>01</b><div><strong>UX/UI DESIGN</strong><i></i></div></article>
-            <article class="skill-row" data-category="design" style="--level:60%;--glow:#ff61e7"><b>02</b><div><strong>FIGMA &amp; PROTOTYPING</strong><i></i></div></article>
-            <article class="skill-row" data-category="build" style="--level:68%;--glow:#62eaff"><b>03</b><div><strong>VIBE CODING</strong><i></i></div></article>
-            <article class="skill-row" data-category="build" style="--level:65%;--glow:#fff36b"><b>04</b><div><strong>AI-ASSISTED WEB DEVELOPMENT</strong><i></i></div></article>
-            <article class="skill-row" data-category="ai" style="--level:72%;--glow:#ff713e"><b>05</b><div><strong>PROMPT ENGINEERING</strong><i></i></div></article>
-            <article class="skill-row" data-category="ai" style="--level:66%;--glow:#9b78ff"><b>06</b><div><strong>AI VIDEO &amp; IMAGE GENERATION</strong><i></i></div></article>
-            <article class="skill-row" data-category="ai" style="--level:58%;--glow:#f5f5ff"><b>07</b><div><strong>AI AGENT DESIGN &amp; WORKFLOW AUTOMATION</strong><i></i></div></article>
+          <span class="proof-count" role="status" aria-live="polite">Showing 7 capabilities</span>
+          <div class="proof-list">
+            <a class="proof-item" data-proof-category="design" href="#case-dashboard"><span class="proof-index">01</span><span class="proof-copy"><strong>UX/UI design</strong><small>Operator panel and room-size display</small></span><span class="proof-tag">Try demo <i aria-hidden="true">↗</i></span></a>
+            <a class="proof-item" data-proof-category="design" href="#work-myhealth"><span class="proof-index">02</span><span class="proof-copy"><strong>Figma &amp; prototyping</strong><small>Related mobile UX design study: MyHealth</small></span><span class="proof-tag">Project note <i aria-hidden="true">↗</i></span></a>
+            <a class="proof-item" data-proof-category="build" href="https://github.com/Hackuloda/suvishan-ai-portfolio" target="_blank" rel="noreferrer"><span class="proof-index">03</span><span class="proof-copy"><strong>Vibe coding</strong><small>Source code for this portfolio</small></span><span class="proof-tag">View code <i aria-hidden="true">↗</i></span></a>
+            <a class="proof-item" data-proof-category="build" href="#work-noirform"><span class="proof-index">04</span><span class="proof-copy"><strong>AI-assisted web development</strong><small>Related storefront: NOIR//FORM</small></span><span class="proof-tag">Project note <i aria-hidden="true">↗</i></span></a>
+            <a class="proof-item" data-proof-category="ai" href="#case-agents"><span class="proof-index">05</span><span class="proof-copy"><strong>Prompt engineering</strong><small>Related workflow: structured briefs with fictional responses</small></span><span class="proof-tag">Try demo <i aria-hidden="true">↗</i></span></a>
+            <a class="proof-item" data-proof-category="ai" href="#portrait-motion"><span class="proof-index">06</span><span class="proof-copy"><strong>AI video &amp; image generation</strong><small>Papa Studio: transparent animated portrait</small></span><span class="proof-tag">View motion <i aria-hidden="true">↗</i></span></a>
+            <a class="proof-item" data-proof-category="ai" href="#case-agents"><span class="proof-index">07</span><span class="proof-copy"><strong>AI agent design &amp; workflow automation</strong><small>Route a task, inspect the draft and approve a simulated handoff</small></span><span class="proof-tag">Try demo <i aria-hidden="true">↗</i></span></a>
           </div>
         </div>
       </div>
@@ -233,15 +255,16 @@
           <div class="contact-item"><span>03 / LOCATION</span><strong>Bang Kruai, Nonthaburi, Thailand</strong><i>⌖</i></div>
           <a class="contact-item github-contact" href="https://github.com/Hackuloda/suvishan-ai-portfolio" target="_blank" rel="noreferrer" aria-label="View Suvishan AI Portfolio on GitHub"><span>04 / GITHUB</span><strong><svg class="github-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.23c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.39.97.1-.75.4-1.27.74-1.56-2.58-.3-5.3-1.29-5.3-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.16 1.18A10.98 10.98 0 0 1 12 6.09c.98 0 1.95.13 2.86.39 2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.41-2.72 5.39-5.31 5.68.42.36.79 1.07.79 2.16v3.25c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg><span>Hackuloda / Suvishan AI Portfolio</span></strong><i>↗</i></a>
           <div class="contact-cvs"><span>DOWNLOAD CV</span><a href="assets/portfolio/Suvishan-CV-EN.pdf" download>Professional CV · EN ↓</a><a href="assets/portfolio/Suvishan-CV-TH.pdf" download lang="th">Professional CV · TH ↓</a><a href="assets/portfolio/Suvishan-Creative-CV.pdf" download>Creative CV ↓</a></div>
-          <div class="contact-projects"><span>SELECTED VIDEO LINKS</span><a href="https://youtu.be/XXi8FHYfVpE" target="_blank" rel="noreferrer">PROJECT FILM 01 ↗</a><a href="https://youtu.be/OybtqrpL2jA" target="_blank" rel="noreferrer">PROJECT FILM 02 ↗</a></div>
+          <div class="contact-projects" id="work-films"><span>SELECTED VIDEO LINKS</span><a href="https://youtu.be/XXi8FHYfVpE" target="_blank" rel="noreferrer">PROJECT FILM 01 ↗</a><a href="https://youtu.be/OybtqrpL2jA" target="_blank" rel="noreferrer">PROJECT FILM 02 ↗</a></div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="shell"><span>© 2026 SUVISHAN P.</span><strong>ENGINEER THE FUTURE.</strong><a href="#top">BACK TO TOP ↑</a></footer>
-  <script src="script.js?v=work1"></script>
+  <script src="script.js?v=proof2"></script>
   <script type="module" src="papa.js?v=avatar-motion1"></script>
   <script type="module" src="worklab.js?v=1"></script>
+  <script src="portfolio-refinements.js?v=2" defer></script>
 </body>
 </html>

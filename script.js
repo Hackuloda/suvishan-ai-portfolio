@@ -33,19 +33,6 @@ if(stage&&matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)'
   });
   window.addEventListener('pointerleave',()=>{stage.style.transform=''});
 }
-const skillPanel=document.querySelector('.skill-panel');
-const skillRows=[...document.querySelectorAll('.skill-row')];
-document.querySelectorAll('.skill-tab').forEach(tab=>tab.addEventListener('click',()=>{
-  document.querySelectorAll('.skill-tab').forEach(t=>t.classList.toggle('active',t===tab));
-  const filter=tab.dataset.filter;
-  skillRows.forEach((row,index)=>{
-    const show=filter==='all'||row.dataset.category===filter;
-    row.classList.toggle('filtered-out',!show);
-    row.classList.remove('pulse');
-    if(show){row.style.setProperty('--delay',`${index*55}ms`);requestAnimationFrame(()=>row.classList.add('pulse'))}
-  });
-}));
-if(skillPanel){new IntersectionObserver(([entry])=>{if(entry.isIntersecting)skillPanel.classList.add('lit')},{threshold:.28}).observe(skillPanel)}
 const videoObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
   const video=entry.target;
   if(entry.isIntersecting){
