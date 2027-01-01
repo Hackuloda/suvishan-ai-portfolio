@@ -4,11 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Suvishan P. — Network Infrastructure, Cybersecurity and AI Portfolio" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b201c'/%3E%3Cpath d='M6 21h6l4-10h5l-4 10h9' fill='none' stroke='%23ffae65' stroke-width='3'/%3E%3C/svg%3E" />
   <title>Suvishan P. — Network & AI Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=featured1" />
+  <link rel="stylesheet" href="worklab.css?v=1" />
+  <link rel="stylesheet" href="lab-dispatch.css?v=1" />
+  <link rel="stylesheet" href="lab-signal.css?v=1" />
+  <link rel="stylesheet" href="lab-relay.css?v=1" />
 </head>
 <body>
   <div class="noise"></div>
@@ -70,115 +75,39 @@
     </section>
 
     <section id="projects" class="section shell" aria-labelledby="work-title">
-      <div class="section-head reveal"><p>03 / PROJECTS</p><h2 id="work-title">Selected <em>work.</em></h2></div>
-      <div class="featured-intro">
-        <span class="featured-kicker"><i aria-hidden="true"></i> FEATURED / THREE PROJECTS</span>
-        <p>Operations, infrastructure and agent orchestration. Explore the design decisions, current scope and a hands-on workflow simulation.</p>
+      <div class="wl-intro">
+        <div><span class="wl-super"><i></i> 03 / SELECTED WORK</span><h2 id="work-title">The systems <em>lab.</em></h2></div>
+        <p>Run a shift. Trace an incident. Route a brief.<br><span>Three hands-on studies in infrastructure and applied AI, built with sample data.</span></p>
       </div>
-      <div class="featured-grid">
-        <article class="featured-card reveal" id="case-dashboard">
-          <header class="featured-card-head">
-            <div><span class="feature-number">01 / OPERATIONS</span><h3>Dashboard MGMT</h3></div>
-            <span class="feature-status">Development prototype</span>
-          </header>
-          <div class="project-visual dashboard-visual" data-walkthrough-visual="dashboard" role="img" aria-label="Illustrative dashboard design with mock control and TV views. Not connected to operational systems.">
-            <div class="visual-chrome"><span><i></i> MGMT / CONTROL</span><small>ILLUSTRATIVE UI · SAMPLE DATA</small></div>
-            <div class="dashboard-mock">
-              <div class="mock-rail"><span class="selected">Overview</span><span>Workflows</span><span>Tasks</span><span>Display</span><span>Settings</span></div>
-              <div class="mock-main">
-                <div class="mock-overline">OPERATIONS / PREVIEW</div>
-                <div class="mock-title">Work in focus<span class="mock-tag">DEMO</span></div>
-                <div class="mock-metrics"><div><small>INBOX</small><strong>Incoming</strong><i></i></div><div><small>AUTOMATION</small><strong>Ready</strong><i></i></div><div><small>DISPLAY</small><strong>TV view</strong><i></i></div></div>
-                <div class="mock-row"><span>Review order workflow</span><b>Queued</b></div>
-                <div class="mock-row"><span>Prepare daily overview</span><b>Ready</b></div>
-                <div class="mock-row"><span>Check handoff</span><b>Review</b></div>
-              </div>
-            </div>
-            <div class="visual-caption"><span>CONTROL DESIGN</span><span>→</span><span>ROOM-SCALE DISPLAY</span></div>
-          </div>
-          <div class="walkthrough-control" data-walkthrough="dashboard"><button type="button" aria-label="Play illustrative Dashboard walkthrough"><span aria-hidden="true">▶</span> <b>Play walkthrough</b></button><p role="status" aria-live="polite">Illustrative control-to-display walkthrough · 6 seconds</p></div>
-          <dl class="case-facts">
+      <div class="wl-controller" data-lab>
+        <nav class="wl-tabs" aria-label="Choose a project demo"><a class="wl-tab wl-dashboard" id="wl-tab-dashboard" href="#case-dashboard" data-lab-tab="dashboard"><span class="wl-tab-icon"><svg viewBox="0 0 37 30" aria-hidden="true"><path d="M2 16h8v-8h12v4h10M2 23h15v-6h15"/><circle cx="32" cy="12" r="2.4"/><path d="M2 6h5"/></svg></span><span class="wl-tab-copy"><span class="wl-tab-meta">01 / Operations</span><strong>Dispatch board</strong></span><span class="wl-tab-arrow" aria-hidden="true">↗</span></a><a class="wl-tab wl-aiops" id="wl-tab-aiops" href="#case-aiops" data-lab-tab="aiops"><span class="wl-tab-icon"><svg viewBox="0 0 37 30" aria-hidden="true"><path d="M4 20l11-12 15 7-13 8zM15 8l2 15"/><circle cx="4" cy="20" r="2.2"/><circle cx="15" cy="8" r="2.2"/><circle cx="30" cy="15" r="2.2"/><circle cx="17" cy="23" r="2.2"/></svg></span><span class="wl-tab-copy"><span class="wl-tab-meta">02 / Infrastructure</span><strong>Service atlas</strong></span><span class="wl-tab-arrow" aria-hidden="true">↗</span></a><a class="wl-tab wl-agents" id="wl-tab-agents" href="#case-agents" data-lab-tab="agents"><span class="wl-tab-icon"><svg viewBox="0 0 37 30" aria-hidden="true"><path d="M4 15h8l7-8h10m-17 8 7 8h10"/><rect x="1" y="12" width="6" height="6" rx="1"/><rect x="27" y="4" width="6" height="6" rx="1"/><rect x="27" y="20" width="6" height="6" rx="1"/></svg></span><span class="wl-tab-copy"><span class="wl-tab-meta">03 / Applied AI</span><strong>Agent relay</strong></span><span class="wl-tab-arrow" aria-hidden="true">↗</span></a></nav>
+        <article class="wl-case wl-dashboard" id="case-dashboard" data-lab-case="dashboard">
+          <div class="wl-byline"><div><span class="wl-index">FIELD STUDY 01</span><h3>Dashboard MGMT</h3></div><span class="wl-status">Development prototype</span></div>
+          <div class="wl-instrument" data-instrument="dispatch"><p class="wl-fallback">Move work from the queue to a shared display. Enable JavaScript for the hands-on demo, or open the case notes below.</p></div>
+          <div class="wl-foot"><details class="wl-notes"><summary><span class="wl-notes-sign" aria-hidden="true"></span>Read the case notes<span class="wl-note-sub"> / problem, approach &amp; scope</span></summary><dl class="case-facts">
             <div><dt>Problem</dt><dd>Operational work and reporting become fragmented across tools and screens.</dd></div>
             <div><dt>Approach</dt><dd>Separate the operator's control view from a read-only, large-screen overview; prioritize status and next actions.</dd></div>
             <div><dt>Tools</dt><dd>Next.js · Supabase · n8n · UX/UI design</dd></div>
             <div><dt>Result</dt><dd>A development prototype explores workflow visibility and display layouts. Live agent routing remains in development.</dd></div>
-          </dl>
-        </article>
-        <article class="featured-card reveal" id="case-aiops">
-          <header class="featured-card-head">
-            <div><span class="feature-number">02 / INFRASTRUCTURE</span><h3>Enterprise AIOps</h3><p>Command Center</p></div>
-            <span class="feature-status concept">Design concept</span>
-          </header>
-          <div class="project-visual aiops-visual" data-walkthrough-visual="aiops" role="img" aria-label="Illustrative infrastructure command center with mock service indicators and a sample incident workflow. Not connected to live telemetry.">
-            <div class="visual-chrome"><span><i></i> AIOPS / OVERVIEW</span><small>ILLUSTRATIVE UI · SAMPLE DATA</small></div>
-            <div class="mock-topology">
-              <div class="topology-core"><span class="status-dot"></span><small>COMMAND CENTER</small><strong>Service overview</strong></div>
-              <div class="topology-grid"><div><span class="status-dot"></span><small>NETWORK</small><strong>Sample healthy</strong></div><div><span class="status-dot amber"></span><small>SERVER</small><strong>Sample review</strong></div><div><span class="status-dot"></span><small>DATABASE</small><strong>Sample healthy</strong></div><div><span class="status-dot muted"></span><small>SECURITY</small><strong>Sample alert</strong></div></div>
-            </div>
-            <div class="incident-flow"><span>DETECT</span><i></i><span>TRIAGE</span><i></i><span>RECOVER</span><i></i><span>VERIFY</span></div>
-          </div>
-          <div class="walkthrough-control" data-walkthrough="aiops"><button type="button" aria-label="Play illustrative AIOps walkthrough"><span aria-hidden="true">▶</span> <b>Play walkthrough</b></button><p role="status" aria-live="polite">Illustrative incident workflow · 8 seconds</p></div>
-          <dl class="case-facts">
+          </dl></details><a href="#case-aiops" class="wl-next">Next: Service atlas <span aria-hidden="true">→</span></a></div>
+        </article><article class="wl-case wl-aiops" id="case-aiops" data-lab-case="aiops">
+          <div class="wl-byline"><div><span class="wl-index">FIELD STUDY 02</span><h3>Enterprise AIOps</h3></div><span class="wl-status">Design concept</span></div>
+          <div class="wl-instrument" data-instrument="signal"><p class="wl-fallback">Trace an alert back to the service that needs attention. Enable JavaScript for the hands-on demo, or open the case notes below.</p></div>
+          <div class="wl-foot"><details class="wl-notes"><summary><span class="wl-notes-sign" aria-hidden="true"></span>Read the case notes<span class="wl-note-sub"> / problem, approach &amp; scope</span></summary><dl class="case-facts">
             <div><dt>Problem</dt><dd>Operators need a clear view of infrastructure health, incident severity and the next escalation step.</dd></div>
             <div><dt>Approach</dt><dd>Unify server, network, database and security status into an incident-first interface, with asset and license visibility.</dd></div>
             <div><dt>Tools</dt><dd>Infrastructure operations · Monitoring architecture · Incident response · UX/UI</dd></div>
             <div><dt>Result</dt><dd>A design concept for triage and operational awareness. This is not a deployed monitoring service or a live incident feed.</dd></div>
-          </dl>
-        </article>
-        <article class="featured-card agent-feature reveal" id="case-agents">
-          <header class="featured-card-head">
-            <div><span class="feature-number">03 / AI ORCHESTRATION</span><h3>AI Agent Design &amp; Development</h3></div>
-            <span class="feature-status">Prototype + simulation</span>
-          </header>
-          <div class="agent-case-layout">
-            <div class="visual-wrap">
-            <div class="project-visual agent-visual" data-walkthrough-visual="agents" role="img" aria-label="Illustrative agent collaboration workflow from intake through role selection and human review.">
-              <div class="visual-chrome"><span><i></i> AGENT / ORCHESTRATION</span><small>ILLUSTRATIVE WORKFLOW</small></div>
-              <div class="agent-map">
-                <div class="map-node"><small>01 / INTAKE</small><strong>Task request</strong></div><span class="map-arrow" aria-hidden="true">→</span>
-                <div class="map-node map-focus"><small>02 / ROUTING</small><strong>Role &amp; scope</strong></div><span class="map-arrow" aria-hidden="true">→</span>
-                <div class="map-node"><small>03 / EXECUTION</small><strong>Role workspace</strong></div><span class="map-arrow" aria-hidden="true">→</span>
-                <div class="map-node"><small>04 / REVIEW</small><strong>Human handoff</strong></div>
-              </div>
-              <div class="agent-map-footer"><span><i></i> ROLE-BASED DESIGN</span><strong>27 roles / 8 departments</strong></div>
-            </div>
-            <div class="walkthrough-control" data-walkthrough="agents"><button type="button" aria-label="Play illustrative Agent walkthrough"><span aria-hidden="true">▶</span> <b>Play walkthrough</b></button><p role="status" aria-live="polite">Illustrative agent handoff · 8 seconds</p></div>
-            </div>
-            <dl class="case-facts">
+          </dl></details><a href="#case-agents" class="wl-next">Next: Agent relay <span aria-hidden="true">→</span></a></div>
+        </article><article class="wl-case wl-agents" id="case-agents" data-lab-case="agents">
+          <div class="wl-byline"><div><span class="wl-index">FIELD STUDY 03</span><h3>AI Agent Design &amp; Development</h3></div><span class="wl-status">Prototype + simulation</span></div>
+          <div class="wl-instrument" data-instrument="relay"><p class="wl-fallback">Follow a brief as people and agents pass the work. Enable JavaScript for the hands-on demo, or open the case notes below.</p></div>
+          <div class="wl-foot"><details class="wl-notes"><summary><span class="wl-notes-sign" aria-hidden="true"></span>Read the case notes<span class="wl-note-sub"> / problem, approach &amp; scope</span></summary><dl class="case-facts">
               <div><dt>Problem</dt><dd>Multi-agent work needs clear ownership, handoffs and understandable task status.</dd></div>
               <div><dt>Approach</dt><dd>Define role responsibilities and workflow states; visualize collaboration and keep approval explicit.</dd></div>
               <div><dt>Tools</dt><dd>AI-assisted development · Blender/GLB interfaces · Workflow prototyping</dd></div>
               <div><dt>Result</dt><dd>Role-based 3D interface prototypes cover 27 roles across eight departments. Dashboard integration is in development, not a live agent service.</dd></div>
-            </dl>
-          </div>
-          <section class="agent-demo" aria-labelledby="agent-demo-title">
-            <div class="demo-heading">
-              <div><span class="feature-number">INTERACTIVE / LOCAL DEMO</span><h4 id="agent-demo-title">Try an agent workflow.</h4><p>Choose a role and route a sample task through a simulated review pipeline.</p></div>
-              <span class="demo-safety"><i></i> SIMULATION ONLY</span>
-            </div>
-            <form class="demo-controls" id="agent-demo-form">
-              <label for="demo-role">Agent role<select id="demo-role" name="role"><option value="network">Network specialist</option><option value="developer">Software developer</option><option value="analyst">Data analyst</option></select></label>
-              <label for="demo-task">Sample task<select id="demo-task" name="task"><option value="network-check">Review a mock connectivity alert</option></select></label>
-              <button class="demo-dispatch" type="submit">Dispatch sample <span aria-hidden="true">→</span></button>
-              <button class="demo-reset" id="demo-reset" type="button">Reset</button>
-            </form>
-            <div class="demo-dashboard">
-              <div class="demo-progress">
-                <div class="demo-run-label"><span id="demo-request">NO TASK DISPATCHED</span><strong id="demo-state" role="status" aria-live="polite">Ready</strong></div>
-                <ol class="demo-steps" aria-label="Workflow stages">
-                  <li data-step="0"><span>01</span><div><b>Intake</b><small>Request received</small></div></li>
-                  <li data-step="1"><span>02</span><div><b>Progress</b><small>Mock analysis</small></div></li>
-                  <li data-step="2"><span>03</span><div><b>Handoff</b><small>Review checkpoint</small></div></li>
-                  <li data-step="3"><span>04</span><div><b>Completed</b><small>Simulated result</small></div></li>
-                </ol>
-              </div>
-              <div class="demo-log" aria-label="Simulated task event log">
-                <h5>EVENT LOG <span>LOCAL ONLY</span></h5>
-                <ol id="demo-events" aria-live="polite" aria-relevant="additions"><li><span>--</span><div>Awaiting a sample task.</div></li></ol>
-                <p>No real agent runs, network requests, account access or financial activity.</p>
-              </div>
-            </div>
-          </section>
+            </dl></details><a href="#case-dashboard" class="wl-next">Next: Dispatch board <span aria-hidden="true">→</span></a></div>
         </article>
       </div>
       <div class="additional-work"><span>MORE PROJECTS</span><div></div></div>
@@ -312,6 +241,6 @@
   <footer class="shell"><span>© 2026 SUVISHAN P.</span><strong>ENGINEER THE FUTURE.</strong><a href="#top">BACK TO TOP ↑</a></footer>
   <script src="script.js?v=work1"></script>
   <script type="module" src="papa.js?v=avatar-motion1"></script>
-  <script type="module" src="agent-demo.js?v=featured1"></script>
+  <script type="module" src="worklab.js?v=1"></script>
 </body>
 </html>
