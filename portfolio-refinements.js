@@ -16,25 +16,34 @@ document.addEventListener('pointerdown', ev => {
   if (mobileNav?.open && !mobileNav.contains(ev.target)) closeMobileNav();
 });
 mobileSize.addEventListener('change', ev => {if(!ev.matches)closeMobileNav();});
-mobileNav?.addEventListener('click', ev => {
+function goToProjectAnchor(ev) {
   const link=ev.target.closest('a[href^="#"]');
   if(!link||ev.button!==0||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
-  // Native anchor history is preserved; the Lab owns tab activation on hashchange.
+  const target=document.getElementById(link.hash.slice(1));
+  if(!target)return;
+  // A single navigation owner prevents native fragment smooth-scrolling from
+  // racing the Lab's tab activation/scroll. Keep normal fragment history.
+  ev.preventDefault();
+  if(location.hash!==link.hash)history.pushState(null,'',link.hash);
   closeMobileNav();
-  setTimeout(()=>{
-    const target=document.getElementById(link.hash.slice(1));
-    if(!target)return;
-    if(target.hasAttribute('data-lab-case')){
-      const tab=document.querySelector('[aria-controls="'+target.id+'"]');
-      tab?.focus({preventScroll:true});
-    }else{
-      const heading=target.querySelector('h1,h2,h3')||target;
-      heading.tabIndex=-1;heading.focus({preventScroll:true});
-    }
-  },80);
-});
+  if(target.hasAttribute('data-lab-case')){
+    const tab=document.querySelector('[aria-controls="'+target.id+'"]');
+    if(tab){
+      tab.click(); // The Lab handles activation, lazy mount and aria state.
+      tab.focus({preventScroll:true});
+      tab.parentElement.scrollIntoView({block:'start',behavior:'instant'});
+    }else target.scrollIntoView({block:'start',behavior:'instant'});
+  }else{
+    const heading=target.querySelector('h1,h2,h3')||target;
+    heading.tabIndex=-1;heading.focus({preventScroll:true});
+    if(target.id==='top')window.scrollTo({top:0,behavior:'instant'});
+    else target.scrollIntoView({block:'start',behavior:'instant'});
+  }
+}
+mobileNav?.addEventListener('click',goToProjectAnchor);
 const panel=document.querySelector('.proof-panel');
 if(panel){
+  panel.addEventListener('click',goToProjectAnchor);
   const buttons=[...panel.querySelectorAll('[data-proof-filter]')];
   const entries=[...panel.querySelectorAll('[data-proof-category]')];
   buttons.forEach(button=>button.addEventListener('click',()=>{
