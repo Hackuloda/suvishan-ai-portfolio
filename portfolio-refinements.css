@@ -124,3 +124,12 @@
  .proof-tag{grid-column:2;margin-top:-4px}
 }
 @media(prefers-reduced-motion:reduce){.menu-bars i,.proof-tag i{transition:none!important;animation:none!important}.proof-tag i{transform:none!important}}
+
+/* Verified employment period; independent work is not represented as employment. */
+.career-independent{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;border-block:1px solid #b8b9ac;padding:16px 4px;margin:0 0 30px;color:#303b31}
+.career-independent>span{font:700 11px/1.3 ui-monospace,monospace;color:#606653;border-right:1px solid #b9bbae;padding-right:22px}
+.career-independent strong{font:650 19px/1.25 "Space Grotesk",Arial,sans-serif;color:#2c382e;letter-spacing:-.025em}
+.career-independent p{font-size:13px;line-height:1.5;margin:3px 0 0;color:#4f574c}
+.career-independent a{font:650 13px/1.4 "Space Grotesk",Arial,sans-serif;color:#705431;text-decoration:underline;text-underline-offset:4px}
+.experience .job>time.career-last-date{font-size:clamp(15px,1.5vw,23px);line-height:1.1}
+@media(max-width:560px){.career-independent{grid-template-columns:1fr;gap:8px;padding:13px 3px;margin-bottom:22px}.career-independent>span{border:0;padding:0}.career-independent strong{font-size:18px}.career-independent a{display:flex;align-items:center;min-height:36px}}

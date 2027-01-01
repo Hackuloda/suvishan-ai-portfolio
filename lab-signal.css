@@ -112,3 +112,13 @@
 @media(max-width:680px){.signal-map-body{min-height:260px}.signal-nodes{grid-template-rows:repeat(2,130px)}.signal-node{width:calc(100% - 8px);padding:5px 2px;gap:3px}.signal-node-top{min-height:64px}.signal-iso{width:68px!important;height:60px!important}.signal-node strong{font-size:12px;line-height:1.15;min-height:28px}.signal-node-dot{flex:none;width:5px;height:5px}.signal-node-metric{font-size:11px;padding:2px 5px}.signal-node[aria-pressed="true"]{outline-offset:0}}
 
 .signal-trend-label{margin:0 0 7px!important}.signal-footer{min-height:0;height:auto}
+
+/* Additional integrated response scenario; domain labels remain legible. */
+.signal-case-kicker small{font-size:9px;letter-spacing:0}
+.signal-next[aria-disabled="false"]{cursor:pointer}
+.signal-console .signal-inbox-foot{margin-top:auto}
+.signal-footer{border-bottom:1px solid var(--signal-border)}
+.signal-open-response{font:700 12px/1.25 "Space Grotesk",Arial,sans-serif;padding:10px 13px;min-height:42px;border:1px solid #92cfb9;color:#dcf6e9;background:#25493f;border-radius:6px;cursor:pointer}
+.signal-open-response:hover{background:#36675a}
+.signal-open-response:focus-visible{outline:2px solid #ffd093;outline-offset:2px}
+@media(max-width:680px){.signal-open-response{order:3;flex:1 1 100%;min-height:44px;text-align:center}}

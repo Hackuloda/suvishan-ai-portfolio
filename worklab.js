@@ -1,5 +1,5 @@
 import { mountDispatch } from './lab-dispatch.js?v=1';
-import { mountSignal } from './lab-signal.js?v=1';
+import { mountSignal } from './lab-signal.js?v=3';
 import { mountRelay } from './lab-relay.js?v=1';
 const lab=document.querySelector('[data-lab]');
 const modules={dispatch:mountDispatch,signal:mountSignal,relay:mountRelay};
@@ -9,7 +9,7 @@ const tablist=lab.querySelector('.wl-tabs');
 tablist.setAttribute('role','tablist');
 const shortcuts={
  dispatch:[['Queue','.dispatch-queue'],['Workflow','.dispatch-detail'],['Next action','.dispatch-actionbar']],
- signal:[['Incidents','.signal-inbox'],['Map','.signal-map-header'],['Evidence','.signal-evidence']],
+ signal:[['Incidents','.signal-inbox'],['Map','.signal-map-header'],['Evidence','.signal-evidence'],['Response','.ir-console']],
  relay:[['Brief','.relay-controls'],['Nodes','.relay-map-area'],['Inspector','.relay-inspector']]
 };
 function addJumpLinks(el){
@@ -24,7 +24,8 @@ function addJumpLinks(el){
  el.before(nav);
 }
 const mounted=new Set();
-const indexFromHash=()=>panels.findIndex(p=>location.hash==='#'+p.id);
+const responseHash=()=>location.hash==='#incident-response';
+const indexFromHash=()=>responseHash()?panels.findIndex(p=>p.id==='case-aiops'):panels.findIndex(p=>location.hash==='#'+p.id);
 function activate(i,writeHash=false,focus=false) {
   const panel=panels[i];
   if (!panel) return;
@@ -57,4 +58,6 @@ panels.forEach((p,i)=>p.querySelector('.wl-next').addEventListener('click',e=>{
  e.preventDefault();activate((i+1)%tabs.length,true,true);tablist.scrollIntoView({block:'start',behavior:'instant'});
 }));
 activate(Math.max(0,indexFromHash()));
-window.addEventListener('hashchange',()=>{const i=indexFromHash();if(i>=0){activate(i);tablist.scrollIntoView({block:'start',behavior:'instant'});}});
+function scrollDestination(){const dest=responseHash()?document.querySelector('#incident-response'):tablist;dest?.scrollIntoView({block:'start',behavior:'instant'});}
+if(responseHash())requestAnimationFrame(scrollDestination);
+window.addEventListener('hashchange',()=>{const i=indexFromHash();if(i>=0){activate(i);scrollDestination();}});
