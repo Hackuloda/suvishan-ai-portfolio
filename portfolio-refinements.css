@@ -8,7 +8,7 @@
 .proof-badge{display:flex;align-items:center;gap:7px;margin-top:4px;white-space:nowrap;color:#cbb89e}
 .proof-badge i{display:block;width:7px;height:7px;border:1px solid #ffb47f;transform:rotate(45deg)}
 .proof-intro{font-size:13px;line-height:1.6;color:#c2c6bf;margin:15px 0 20px;max-width:500px}
-.proof-filters{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;border:1px solid #525850;border-radius:9px;padding:4px;background:#0f1311}
+.proof-filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;border:1px solid #525850;border-radius:9px;padding:4px;background:#0f1311}
 .proof-filters button{position:relative;font:650 12px/1.2 "Space Grotesk",Arial,sans-serif;border:1px solid transparent;border-radius:5px;padding:10px 7px;background:transparent;color:#c9ccc6;cursor:pointer;min-height:38px;white-space:nowrap}
 .proof-filters button:hover{background:#272d26}
 .proof-filters button[aria-pressed="true"]{background:#e7e9dd;color:#172016;border-color:#e7e9dd}
@@ -17,8 +17,9 @@
 .proof-count{display:block;margin:14px 0 2px;color:#b3b7b1}
 .proof-list{min-width:0}
 .proof-item{--proof-accent:#a7d5cc;display:grid;grid-template-columns:27px minmax(0,1fr) auto;gap:12px;align-items:center;text-decoration:none;color:#f0f3ee;border-top:1px solid #414741;padding:13px 0;min-height:66px;position:relative}
+.proof-item[data-proof-category="core"]{--proof-accent:#a7dbc1}
 .proof-item[data-proof-category="build"]{--proof-accent:#e2b589}
-.proof-item[data-proof-category="ai"]{--proof-accent:#cebef0}
+.proof-item[data-proof-category~="ai"]{--proof-accent:#cebef0}
 .proof-item[hidden]{display:none!important}
 .proof-index{font:600 11px/1 ui-monospace,monospace;color:var(--proof-accent);border:1px solid #4b554c;border-radius:4px;width:27px;height:29px;display:grid;place-items:center}
 .proof-copy{min-width:0}
@@ -133,3 +134,6 @@
 .career-independent a{font:650 13px/1.4 "Space Grotesk",Arial,sans-serif;color:#705431;text-decoration:underline;text-underline-offset:4px}
 .experience .job>time.career-last-date{font-size:clamp(15px,1.5vw,23px);line-height:1.1}
 @media(max-width:560px){.career-independent{grid-template-columns:1fr;gap:8px;padding:13px 3px;margin-bottom:22px}.career-independent>span{border:0;padding:0}.career-independent strong{font-size:18px}.career-independent a{display:flex;align-items:center;min-height:36px}}
+
+/* Expanded evidence index: keep filters comfortable on compact phones. */
+@media(max-width:560px){.proof-filters{grid-template-columns:repeat(3,minmax(0,1fr))}.proof-filters button{min-height:44px}}

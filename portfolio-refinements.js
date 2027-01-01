@@ -31,7 +31,10 @@ function goToProjectAnchor(ev) {
     if(tab){
       tab.click(); // The Lab handles activation, lazy mount and aria state.
       tab.focus({preventScroll:true});
-      tab.parentElement.scrollIntoView({block:'start',behavior:'instant'});
+      if (link.hasAttribute('data-proof-notes')) {
+        const notes=target.querySelector('.wl-notes');
+        if(notes){ notes.open=true;notes.querySelector('summary').focus({preventScroll:true});notes.scrollIntoView({block:'start',behavior:'instant'}); }
+      } else tab.parentElement.scrollIntoView({block:'start',behavior:'instant'});
     }else target.scrollIntoView({block:'start',behavior:'instant'});
   }else{
     const heading=target.querySelector('h1,h2,h3')||target;
@@ -46,15 +49,17 @@ if(panel){
   panel.addEventListener('click',goToProjectAnchor);
   const buttons=[...panel.querySelectorAll('[data-proof-filter]')];
   const entries=[...panel.querySelectorAll('[data-proof-category]')];
-  buttons.forEach(button=>button.addEventListener('click',()=>{
+  const selectProofFilter = button => {
     const filter=button.dataset.proofFilter;
     for(const candidate of buttons)candidate.setAttribute('aria-pressed',String(candidate===button));
     let shown=0;
     for(const entry of entries){
-      const visible=filter==='all'||entry.dataset.proofCategory===filter;
+      const visible=filter==='all'||entry.dataset.proofCategory.split(/\s+/).includes(filter);
       entry.hidden=!visible;
       if(visible)shown++;
     }
-    panel.querySelector('.proof-count').textContent='Showing '+shown+' '+(shown===1?'capability':'capabilities');
-  }));
+    panel.querySelector('.proof-count').textContent='Showing '+shown+' of '+entries.length+' capabilities';
+  };
+  buttons.forEach(button=>button.addEventListener('click',()=>selectProofFilter(button)));
+  selectProofFilter(buttons.find(button=>button.dataset.proofFilter==='core') || buttons[0]);
 }
