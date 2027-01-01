@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=work2" />
+  <link rel="stylesheet" href="styles.css?v=avatar-motion1" />
 </head>
 <body>
   <div class="noise"></div>
@@ -30,9 +30,10 @@
       <div class="hero-stage" data-tilt>
         <div class="orb"><span class="firefly-ring" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
         <div class="display-word">AI ARCHITECT</div>
-        <button class="papa" type="button" aria-label="Suvishan smiling and giving a thumbs-up" disabled>
-          <img src="assets/portfolio/Papa-Studio.png" width="650" height="1060" fetchpriority="high" alt="Suvishan smiling and giving a thumbs-up in a black T-shirt and sneakers" />
-        </button>
+        <div class="papa" aria-label="Suvishan's animated portrait">
+          <img class="papa-poster" src="assets/portfolio/Papa-Motion-Poster-v1.png" width="720" height="1280" fetchpriority="high" alt="Suvishan smiling in a black T-shirt and sneakers" />
+          <video class="papa-video" data-src="assets/portfolio/Papa-Motion-v1.webm" data-fallback="assets/portfolio/Papa-Motion-Fallback-v1.png" width="720" height="1280" muted loop playsinline preload="none" aria-hidden="true"></video>
+        </div>
         <button class="papa-motion" type="button" aria-label="Pause animation" hidden><span aria-hidden="true">Ⅱ</span></button>
         <div class="hud hud-a"><small>UPTIME MINDSET</small><strong>17+</strong><span>YEARS</span></div>
         <div class="hud hud-b"><small>CORE SYSTEMS</small><strong>INFRASTRUCTURE</strong><span>+ APPLIED AI</span></div>
@@ -129,8 +130,8 @@
         </article>
         <article class="work-item reveal">
           <svg viewBox="0 0 100 80" aria-hidden="true"><path d="M29 60Q10 39 27 20Q47 0 72 20Q90 37 71 60M37 59q13 12 26 0M22 34h22l3 4h6l3-4h22M23 34q-1 25 20 14l4-10M77 34q1 25-20 14l-4-10"/><path class="eyes" d="M34 40v4M66 40v4"/></svg>
-          <div><span>11 / INTERACTIVE 3D</span><h3>Papa Studio</h3></div>
-          <p>I sculpted the character at the top of this page in Blender and brought it to life with Three.js. Move your pointer to guide his gaze or tap him for a wink.</p>
+          <div><span>11 / AI MOTION DESIGN</span><h3>Papa Studio</h3></div>
+          <p>An AI-assisted animated portrait based on my own image. I integrated its transparent-background motion into a responsive web hero with a pause control and reduced-motion support.</p>
         </article>
       </div>
     </section>
@@ -213,6 +214,6 @@
 
   <footer class="shell"><span>© 2026 SUVISHAN P.</span><strong>ENGINEER THE FUTURE.</strong><a href="#top">BACK TO TOP ↑</a></footer>
   <script src="script.js?v=work1"></script>
-  <script type="module" src="papa.js?v=studio2"></script>
+  <script type="module" src="papa.js?v=avatar-motion1"></script>
 </body>
 </html>

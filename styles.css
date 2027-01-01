@@ -12,9 +12,8 @@
 }
 .hero-stage .papa {
   position:absolute; z-index:2; top:-6%; left:50%; height:108%; width:auto;
-  aspect-ratio:520/840; transform:translateX(-50%) translateZ(42px);
-  padding:0; border:0; background:none; cursor:pointer;
-  filter:drop-shadow(0 17px 14px #0005);
+  aspect-ratio:9/16; transform:translateX(-50%) translateZ(42px);
+  pointer-events:none; filter:drop-shadow(0 17px 14px #0005);
 }
 .hero-stage .papa-motion {
   position:absolute;right:3%;bottom:9%;z-index:5;
@@ -22,12 +21,10 @@
   font:700 15px/1 sans-serif;color:white;background:#1119;cursor:pointer;
 }
 .papa-motion:is(:hover,:focus-visible){color:black;background:white}
-.papa:disabled {cursor:default}
-.papa img,.papa canvas {position:absolute;inset:0;width:100%;height:100%;display:block}
-.papa canvas {opacity:0}
-.papa.ready canvas {opacity:1}
-.papa.ready img {opacity:0}
-.papa:focus-visible {outline:2px solid white;border-radius:25px}
+.papa img,.papa video {position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;background:transparent}
+.papa video {visibility:hidden}
+.papa.is-video video {visibility:visible}
+.papa.is-video img {visibility:hidden}
 .hero-stage .hud-b {right:0;top:8%;max-width:32%;padding:12px;box-sizing:border-box}
 .hero-stage .hud-b strong {font-size:clamp(11px,1.21vw,19px)}
 @media(max-width:1180px){
